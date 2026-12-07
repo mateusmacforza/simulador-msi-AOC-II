@@ -22,16 +22,5 @@ A mudança de 64 para 128 bytes elevou a taxa de misses em 28,91, 21,09 e 10,94 
 - Os três traces são distintos: não é possível atribuir causalmente todas as diferenças ao número de núcleos.
 - Não foram simulados ciclos, latência, IPC ou tempo de execução. Menor taxa de misses não implica necessariamente menor tempo real.
 
-## Conferência detalhada pendente
 
-Os 18 CSVs detalhados não foram fornecidos nesta conversa. Execute `python validar_resultados.py` na raiz do projeto para reconciliar contadores, conferir tag e índice, eventos de write-back e invalidações e levantar substituições e candidatos a falso compartilhamento. O script não constitui uma verificação formal de toda a máquina de estados. A validação dos testes automatizados (11 aprovados) e execução oficial (18 configurações) foi informada pelo terminal do integrante.
 
-## Roteiro sugerido para os slides
-
-1. Objetivo e arquitetura multicore; estados MSI.
-2. Mapeamento direto, transações e regras de contabilização.
-3. Metodologia: 18 configurações, 128 operações cada, três traces.
-4. Gráficos: taxa de misses, write-backs, invalidações e influência das entradas.
-5. Conclusões observadas e limites; distinguir hipótese de evidência.
-
-Fonte: `results/resumo.csv` fornecido pelo integrante. Os três gráficos de barras utilizam 16 entradas; o gráfico de linhas compara todas as entradas.
