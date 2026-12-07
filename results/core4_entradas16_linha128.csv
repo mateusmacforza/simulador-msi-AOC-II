@@ -1,0 +1,129 @@
+nucleo,operacao,endereco,hit,indice,tag,offset,transicao_processador,operacao_barramento,transicoes_barramento,write_backs,invalidacoes,cache_para_cache,substituicao,eventos_write_back
+2,R,268533892,False,1,131120,4,I -> S,BusRd,[],0,0,False,,[]
+3,R,268533956,False,1,131120,68,I -> S,BusRd,[],0,0,False,,[]
+1,R,268533828,False,0,131120,68,I -> S,BusRd,[],0,0,False,,[]
+2,W,268533892,True,1,131120,4,S -> M,BusUpgr,"[{""nucleo"": 3, ""transicao"": ""S -> I""}]",0,1,False,,[]
+0,R,268533764,False,0,131120,4,I -> S,BusRd,[],0,0,False,,[]
+1,W,268533828,True,0,131120,68,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,W,268533956,False,1,131120,68,I -> M,BusRdX,"[{""nucleo"": 2, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+3,R,268533960,True,1,131120,72,M -> M,,[],0,0,False,,[]
+2,R,268533896,False,1,131120,8,I -> S,BusRd,"[{""nucleo"": 3, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+3,W,268533960,True,1,131120,72,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+1,R,268533832,True,0,131120,72,M -> M,,[],0,0,False,,[]
+1,W,268533832,True,0,131120,72,M -> M,,[],0,0,False,,[]
+0,W,268533764,False,0,131120,4,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+1,R,268533836,False,0,131120,76,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+3,R,268533964,True,1,131120,76,M -> M,,[],0,0,False,,[]
+1,W,268533836,True,0,131120,76,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,W,268533964,True,1,131120,76,M -> M,,[],0,0,False,,[]
+0,R,268533768,False,0,131120,8,I -> S,BusRd,"[{""nucleo"": 1, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+1,R,268533840,True,0,131120,80,S -> S,,[],0,0,False,,[]
+1,W,268533840,True,0,131120,80,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,R,268533968,True,1,131120,80,M -> M,,[],0,0,False,,[]
+1,R,268533844,True,0,131120,84,M -> M,,[],0,0,False,,[]
+2,W,268533896,False,1,131120,8,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,W,268533768,False,0,131120,8,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+2,R,268533900,True,1,131120,12,M -> M,,[],0,0,False,,[]
+3,W,268533968,False,1,131120,80,I -> M,BusRdX,"[{""nucleo"": 2, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+3,R,268533972,True,1,131120,84,M -> M,,[],0,0,False,,[]
+1,W,268533844,False,0,131120,84,I -> M,BusRdX,"[{""nucleo"": 0, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+2,W,268533900,False,1,131120,12,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,R,268533772,False,0,131120,12,I -> S,BusRd,"[{""nucleo"": 1, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+0,W,268533772,True,0,131120,12,S -> M,BusUpgr,"[{""nucleo"": 1, ""transicao"": ""S -> I""}]",0,1,False,,[]
+1,R,268533848,False,0,131120,88,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+2,R,268533904,True,1,131120,16,M -> M,,[],0,0,False,,[]
+0,R,268533776,True,0,131120,16,S -> S,,[],0,0,False,,[]
+0,W,268533776,True,0,131120,16,S -> M,BusUpgr,"[{""nucleo"": 1, ""transicao"": ""S -> I""}]",0,1,False,,[]
+0,R,268533780,True,0,131120,20,M -> M,,[],0,0,False,,[]
+3,W,268533972,False,1,131120,84,I -> M,BusRdX,"[{""nucleo"": 2, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,W,268533904,False,1,131120,16,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,W,268533780,True,0,131120,20,M -> M,,[],0,0,False,,[]
+2,R,268533908,True,1,131120,20,M -> M,,[],0,0,False,,[]
+1,W,268533848,False,0,131120,88,I -> M,BusRdX,"[{""nucleo"": 0, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+1,R,268533852,True,0,131120,92,M -> M,,[],0,0,False,,[]
+3,R,268533976,False,1,131120,88,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+1,W,268533852,True,0,131120,92,M -> M,,[],0,0,False,,[]
+3,W,268533976,True,1,131120,88,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+2,W,268533908,False,1,131120,20,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,R,268533912,True,1,131120,24,M -> M,,[],0,0,False,,[]
+2,W,268533912,True,1,131120,24,M -> M,,[],0,0,False,,[]
+3,R,268533980,False,1,131120,92,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+1,R,268533856,True,0,131120,96,M -> M,,[],0,0,False,,[]
+3,W,268533980,True,1,131120,92,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+1,W,268533856,True,0,131120,96,M -> M,,[],0,0,False,,[]
+2,R,268533916,False,1,131120,28,I -> S,BusRd,"[{""nucleo"": 3, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,W,268533916,True,1,131120,28,S -> M,BusUpgr,"[{""nucleo"": 3, ""transicao"": ""S -> I""}]",0,1,False,,[]
+2,R,268533920,True,1,131120,32,M -> M,,[],0,0,False,,[]
+2,W,268533920,True,1,131120,32,M -> M,,[],0,0,False,,[]
+3,R,268533984,False,1,131120,96,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,R,268533924,True,1,131120,36,S -> S,,[],0,0,False,,[]
+0,R,268533784,False,0,131120,24,I -> S,BusRd,"[{""nucleo"": 1, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+0,W,268533784,True,0,131120,24,S -> M,BusUpgr,"[{""nucleo"": 1, ""transicao"": ""S -> I""}]",0,1,False,,[]
+0,R,268533788,True,0,131120,28,M -> M,,[],0,0,False,,[]
+1,R,268533860,False,0,131120,100,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+1,W,268533860,True,0,131120,100,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+2,W,268533924,True,1,131120,36,S -> M,BusUpgr,"[{""nucleo"": 3, ""transicao"": ""S -> I""}]",0,1,False,,[]
+2,R,268533928,True,1,131120,40,M -> M,,[],0,0,False,,[]
+1,R,268533864,True,0,131120,104,M -> M,,[],0,0,False,,[]
+1,W,268533864,True,0,131120,104,M -> M,,[],0,0,False,,[]
+3,W,268533984,False,1,131120,96,I -> M,BusRdX,"[{""nucleo"": 2, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,W,268533928,False,1,131120,40,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+1,R,268533868,True,0,131120,108,M -> M,,[],0,0,False,,[]
+2,R,268533932,True,1,131120,44,M -> M,,[],0,0,False,,[]
+1,W,268533868,True,0,131120,108,M -> M,,[],0,0,False,,[]
+2,W,268533932,True,1,131120,44,M -> M,,[],0,0,False,,[]
+2,R,268533936,True,1,131120,48,M -> M,,[],0,0,False,,[]
+1,R,268533872,True,0,131120,112,M -> M,,[],0,0,False,,[]
+1,W,268533872,True,0,131120,112,M -> M,,[],0,0,False,,[]
+0,W,268533788,False,0,131120,28,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+3,R,268533988,False,1,131120,100,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+1,R,268533876,False,0,131120,116,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+0,R,268533792,True,0,131120,32,S -> S,,[],0,0,False,,[]
+1,W,268533876,True,0,131120,116,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,W,268533988,True,1,131120,100,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+2,W,268533936,False,1,131120,48,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+3,R,268533992,False,1,131120,104,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,W,268533792,False,0,131120,32,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+0,R,268533796,True,0,131120,36,M -> M,,[],0,0,False,,[]
+1,R,268533880,False,0,131120,120,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+2,R,268533940,True,1,131120,52,S -> S,,[],0,0,False,,[]
+3,W,268533992,True,1,131120,104,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,R,268533996,True,1,131120,108,M -> M,,[],0,0,False,,[]
+1,W,268533880,True,0,131120,120,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,W,268533996,True,1,131120,108,M -> M,,[],0,0,False,,[]
+3,R,268534000,True,1,131120,112,M -> M,,[],0,0,False,,[]
+3,W,268534000,True,1,131120,112,M -> M,,[],0,0,False,,[]
+0,W,268533796,False,0,131120,36,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+0,R,268533800,True,0,131120,40,M -> M,,[],0,0,False,,[]
+0,W,268533800,True,0,131120,40,M -> M,,[],0,0,False,,[]
+2,W,268533940,False,1,131120,52,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,R,268533804,True,0,131120,44,M -> M,,[],0,0,False,,[]
+3,R,268534004,False,1,131120,116,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,R,268533944,True,1,131120,56,S -> S,,[],0,0,False,,[]
+0,W,268533804,True,0,131120,44,M -> M,,[],0,0,False,,[]
+0,R,268533808,True,0,131120,48,M -> M,,[],0,0,False,,[]
+3,W,268534004,True,1,131120,116,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,R,268534008,True,1,131120,120,M -> M,,[],0,0,False,,[]
+2,W,268533944,False,1,131120,56,I -> M,BusRdX,"[{""nucleo"": 3, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,R,268533948,True,1,131120,60,M -> M,,[],0,0,False,,[]
+0,W,268533808,True,0,131120,48,M -> M,,[],0,0,False,,[]
+2,W,268533948,True,1,131120,60,M -> M,,[],0,0,False,,[]
+3,W,268534008,False,1,131120,120,I -> M,BusRdX,"[{""nucleo"": 2, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,R,268533812,True,0,131120,52,M -> M,,[],0,0,False,,[]
+0,W,268533812,True,0,131120,52,M -> M,,[],0,0,False,,[]
+0,R,268533816,True,0,131120,56,M -> M,,[],0,0,False,,[]
+3,R,268534012,True,1,131120,124,M -> M,,[],0,0,False,,[]
+1,R,268533884,False,0,131120,124,I -> S,BusRd,"[{""nucleo"": 0, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 0, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+3,W,268534012,True,1,131120,124,M -> M,,[],0,0,False,,[]
+1,W,268533884,True,0,131120,124,S -> M,BusUpgr,"[{""nucleo"": 0, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,R,268534016,False,2,131120,0,I -> S,BusRd,[],0,0,False,,[]
+2,R,268533952,False,1,131120,64,I -> S,BusRd,"[{""nucleo"": 3, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 3, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+2,W,268533952,True,1,131120,64,S -> M,BusUpgr,"[{""nucleo"": 3, ""transicao"": ""S -> I""}]",0,1,False,,[]
+1,R,268533888,False,1,131120,0,I -> S,BusRd,"[{""nucleo"": 2, ""transicao"": ""M -> S""}]",1,0,False,,"[{""nucleo"": 2, ""endereco"": 268533888, ""motivo"": ""barramento""}]"
+0,W,268533816,False,0,131120,56,I -> M,BusRdX,"[{""nucleo"": 1, ""transicao"": ""M -> I""}]",1,1,False,,"[{""nucleo"": 1, ""endereco"": 268533760, ""motivo"": ""barramento""}]"
+1,W,268533888,True,1,131120,0,S -> M,BusUpgr,"[{""nucleo"": 2, ""transicao"": ""S -> I""}]",0,1,False,,[]
+3,W,268534016,True,2,131120,0,S -> M,BusUpgr,[],0,0,False,,[]
+0,R,268533820,True,0,131120,60,M -> M,,[],0,0,False,,[]
+0,W,268533820,True,0,131120,60,M -> M,,[],0,0,False,,[]
+0,R,268533824,True,0,131120,64,M -> M,,[],0,0,False,,[]
+0,W,268533824,True,0,131120,64,M -> M,,[],0,0,False,,[]
