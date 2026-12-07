@@ -14,7 +14,7 @@ def ler_arquivo(caminho, num_nucleos, base_endereco=16, base_nucleo=0):
                 continue
             try:
                 nucleo, operacao, endereco = linha.replace(',', ' ').split()
-                nucleo = int(nucleo) - base_nucleo
+                nucleo = int(nucleo, 16) - base_nucleo
                 endereco = int(endereco, 16 if endereco.lower().startswith('0x') else base_endereco)
                 operacao = operacao.upper()
                 if not 0 <= nucleo < num_nucleos or operacao not in ('R', 'W') or not 0 <= endereco < 2**32:
