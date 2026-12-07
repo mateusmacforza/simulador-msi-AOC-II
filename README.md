@@ -1,7 +1,5 @@
 # Simulador MSI — AOC II
 
-Trabalho prático de Arquitetura e Organização de Computadores II — UFSJ, 2026.2. Professor Charles F. de Barros.
-
 ## Objetivo
 
 Simular eventos de coerência de cache pelo protocolo MSI em uma arquitetura multicore, com caches privadas diretamente mapeadas, endereços de 32 bits e palavras de 4 bytes. São avaliadas 18 combinações: 4, 8 ou 16 núcleos; 16, 32 ou 64 entradas; linhas de 64 ou 128 bytes.
@@ -35,10 +33,6 @@ Opções: `--entrada`, `--saida`, `--base-endereco 10` para endereços decimais 
 - `tests/test_simulador.py`: testes automatizados.
 - `gerar_graficos.py`: gráficos reproduzíveis a partir do resumo.
 - `validar_resultados.py`: conferência de consistência e inspeção dos eventos detalhados.
-
-## Modelo adotado
-
-Estados M (modificado), S (compartilhado) e I (inválido). Política write-back e write-allocate. Transações BusRd, BusRdX e BusUpgr. Uma escrita em S é hit, mas exige exclusividade; intervenções remotas em M e substituições locais de M geram write-back. A substituição local não conta como invalidação forçada. O fornecimento é modelado pela memória, sem transferência direta cache a cache; são simulados metadados e eventos, não valores reais nem latências. Não há flush artificial ao final.
 
 ## Resultados
 
